@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Spark (스파크 임시 파일 및 로그)
+checkpoint/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Docker & Data (도커 볼륨 데이터 방지)
+postgres_data/
+kafka_data/
+zookeeper_data/
+
+# OS Settings (맥/윈도우 시스템 파일)
+.DS_Store
+Thumbs.db
